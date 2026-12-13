@@ -1,0 +1,1 @@
+This repository contains the source data and MATLAB code associated with the manuscript “Quorum-sensing crosstalk promotes compositional stability in synthetic microbial communities” by Yongsheng Zhou et al. The repository provides the files required to reproduce the key analyses, mathematical modelling results and figures reported in the manuscript.
